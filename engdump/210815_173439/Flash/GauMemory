@@ -1,0 +1,191 @@
+000009630 ms 1970-01-01 00:00:02,932 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_DIAGNOSIS_RESET
+000010682 ms 1970-01-01 00:00:03,022 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000009935 ms 2012-07-13 08:33:02,934 5    21     0 C: run fault pid 4125 tid 3 signal 11 code 2 ip 0 usr/bin/vdev-flexgps
+000010122 ms 2012-07-13 08:33:03,112 1 10000     0 C: restart terminated /usr/bin/vdev-flexgps
+
+002613804 ms 2012-08-01 20:44:47,803 5    21     0 C: run fault pid 4116 tid 4 signal 11 code 1 ip 0x105f40 sbin/devc-gpsatlasii
+002614559 ms 2012-08-01 20:44:48,559 1 10000     0 C: restart terminated /usr/bin/vdev-flexgps
+
+002615032 ms 2012-08-01 20:44:48,653 1 10000     0 C: restart terminated /sbin/devc-gpsatlasii
+
+002615558 ms 2012-08-01 20:44:48,673 1 10000     0 C: restart terminated /usr/bin/vdev-flexgps
+
+000023085 ms 2012-09-29 16:02:51,084 5    21     0 C: run fault pid 4132 tid 3 signal 11 code 2 ip 0 usr/bin/vdev-flexgps
+000023338 ms 2012-09-29 16:02:51,338 1 10000     0 C: restart terminated /usr/bin/vdev-flexgps
+
+000017491 ms 2012-10-27 15:53:08,491 5    21     0 C: run fault pid 4111 tid 2 signal 11 code 1 ip 0x106c2ec sbin/devb-sercd-shinwa-rneg
+000018624 ms 2012-10-27 15:53:09,624 1 10000     0 C: restart terminated /sbin/devb-sercd-shinwa-rneg
+
+000037005 ms 2012-10-27 15:53:28,005 5    21     0 C: run fault pid 8207 tid 2 signal 11 code 1 ip 0x106c2ec sbin/devb-sercd-shinwa-rneg
+000039121 ms 2012-10-27 15:53:30,120 1 10000     0 C: restart terminated /sbin/devb-sercd-shinwa-rneg
+
+000055571 ms 2012-10-27 15:53:46,571 5    21     0 C: run fault pid 12303 tid 2 signal 11 code 1 ip 0x106c2ec sbin/devb-sercd-shinwa-rneg
+000056383 ms 2012-10-27 15:53:47,382 1 10000     0 C: restart terminated /sbin/devb-sercd-shinwa-rneg
+
+000072148 ms 2012-10-27 15:54:03,147 5    21     0 C: run fault pid 20495 tid 2 signal 11 code 1 ip 0x106c2ec sbin/devb-sercd-shinwa-rneg
+000073043 ms 2012-10-27 15:54:04,043 1 10000     0 C: restart terminated /sbin/devb-sercd-shinwa-rneg
+
+000081173 ms 2012-10-27 15:54:05,973 1 10000     0 C: pid 4115: ExecutorGotErrCmp: MEDIA_DETECTION (reqState: Loaded, curState: Shutdown, errType: comp timeout)
+000081179 ms 2012-10-27 15:54:05,973 1 10000     0 C: pid 4115: ERROR: WRONG OnOffComponentState State!
+000081186 ms 2012-10-27 15:54:05,974 1 10000     0 C: pid 4115: 24) OnOffComponent:  <MEDIA_DETECTION>,
+000081192 ms 2012-10-27 15:54:05,974 1 10000     0 C: pid 4115:     Requested State: <Loaded>, CurrentState: <Shutdown>
+000088746 ms 2012-10-27 15:54:19,746 5    21     0 C: run fault pid 24591 tid 2 signal 11 code 1 ip 0x106c2ec sbin/devb-sercd-shinwa-rneg
+000089880 ms 2012-10-27 15:54:20,880 1 10000     0 C: restart terminated /sbin/devb-sercd-shinwa-rneg
+
+000106225 ms 2012-10-27 15:54:37,225 5    21     0 C: run fault pid 36879 tid 2 signal 11 code 1 ip 0x106c2ec sbin/devb-sercd-shinwa-rneg
+000107475 ms 2012-10-27 15:54:38,474 1 10000     0 C: restart terminated /sbin/devb-sercd-shinwa-rneg
+
+000116602 ms 2012-10-27 15:54:47,602 1 10000     0 C: restart terminated /usr/bin/srv_drivehandler
+
+000230400 ms 2012-12-10 22:26:32,399 1 10000     0 C: pid 4127: thread 57 (readerthread_readerthread_microphone_device_rule) exceeded watchdog time
+000233483 ms 2012-12-10 22:26:35,483 1 10000     0 C: pid 4113: WD ERROR - Thread readerthread_readerthread_microphone_device_rule Context 57 TID 30 in Process reload - CPU consumed in last 55987 ms by procnto-instr TID 1 idle   0f 32.072 % reloadnav TID 52 MapDrawTask_map2D  10r 27.182 % devc-gpsatlasii TID 5   50r 5.440 % reloadnav TID 16 MapviewerViewThread  10r 2.997 % reloadnav TID 46 GHydraLitControllerTaskWorkerThreadA_GHydraInterface  10r 2.965 % 
+000233889 ms 2012-12-10 22:26:35,888 5    21     0 C: run fault pid 4127 tid 30 signal 6 code -1 ip 0x3c77b4 ./reload
+000009290 ms 1970-01-01 00:00:03,272 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000021468 ms 2013-03-06 23:41:14,468 5    21     0 C: run fault pid 4132 tid 3 signal 11 code 2 ip 0 usr/bin/vdev-flexgps
+000022055 ms 2013-03-06 23:41:15,054 1 10000     0 C: restart terminated /usr/bin/vdev-flexgps
+
+001231874 ms 2013-06-15 13:54:28,873 5    21     0 C: run fault pid 4124 tid 14 signal 11 code 1 ip 0x54efc8 ./reloadnav
+001234633 ms 2013-06-15 13:54:31,632 1 10000     0 C: pid 4113: unexpected termination of process "reloadnav". Application may be instable
+000009837 ms 1970-01-01 00:00:03,463 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000010475 ms 2013-07-20 12:22:06,474 5    21     0 C: run fault pid 4129 tid 3 signal 11 code 2 ip 0 usr/bin/vdev-flexgps
+000010739 ms 2013-07-20 12:22:06,738 1 10000     0 C: restart terminated /usr/bin/vdev-flexgps
+
+000748096 ms 2014-02-09 02:15:54,096 5    21     0 C: run fault pid 4126 tid 32 signal 6 code 0 ip 0x1033c78 ./reloadnav
+000751248 ms 2014-02-09 02:15:57,247 1 10000     0 C: pid 4113: unexpected termination of process "reloadnav". Application may be instable
+000010353 ms 1970-01-01 00:00:03,435 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000010884 ms 1970-01-01 00:00:03,528 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000009904 ms 1970-01-01 00:00:03,630 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000006908 ms 1970-01-01 00:00:03,613 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000011451 ms 1970-01-01 00:00:03,747 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000046429 ms 2015-10-15 10:07:21,428 1 10000     0 C: pid 4115: ExecutorGotErrCmp: PVCShutdown (reqState: NoShutdown, curState: ShutdownOk, errType: unmotivated state change)
+000046477 ms 2015-10-15 10:07:21,440 1 10000     0 C: pid 4115: ERROR: WRONG OnOffComponentState State!
+000046484 ms 2015-10-15 10:07:21,445 1 10000     0 C: pid 4115: 15) OnOffComponent:  <PVCShutdown>,
+000046491 ms 2015-10-15 10:07:21,448 1 10000     0 C: pid 4115:     Requested State: <NoShutdown>, CurrentState: <ShutdownOk>
+000046498 ms 2015-10-15 10:07:21,450 1 10000     0 C: pid 4115: COnOffExecutor::handleErrorComponents() - Set State 'STATE_EXECUTOR_ERROR'
+000049457 ms 2015-10-15 10:07:24,457 1 10000     0 C: pid 4115: CSPOnOffRequester.cpp:933: FATAL ERROR "OnOffExecutor is in failure state!" occured
+000049816 ms 2015-10-15 10:07:24,816 5    21     0 C: run fault pid 4115 tid 10 signal 6 code 0 ip 0x1033c78 ./early
+000053825 ms 2015-10-15 10:07:28,824 1 10000     0 C: pid 4113: unexpected termination of process "early". Application may be instable
+000010948 ms 1970-01-01 00:00:03,704 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000216859 ms 2015-12-02 13:03:45,858 1 10000     0 C: pid 4129: thread 57 (readerthread_readerthread_microphone_device_rule) exceeded watchdog time
+000219942 ms 2015-12-02 13:03:48,942 1 10000     0 C: pid 4113: WD ERROR - Thread readerthread_readerthread_microphone_device_rule Context 57 TID 31 in Process reload - CPU consumed in last 56227 ms by procnto-instr TID 1 idle   0f 77.556 % devc-gpsatlasii TID 5   11r 6.109 % ndr TID 1   11r 1.282 % reloadnav TID 9 FBlockNavigationThread  10r 1.200 % ndr TID 5   18r 1.150 % 
+000220364 ms 2015-12-02 13:03:49,364 5    21     0 C: run fault pid 4129 tid 31 signal 6 code -1 ip 0x3c77b4 ./reload
+000011405 ms 1970-01-01 00:00:03,718 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000037211 ms 2016-06-04 02:37:12,204 1 10000     0 C: pid 4129: CPAddressbookPresCtrl::responseCheckDBConsistencyOfAddressbook() Invalid adb database identified -> copied to /HBpersistence/core
+
+000037514 ms 2016-06-04 03:45:09,513 1 10000     0 C: pid 4129: CPAddressbookPresCtrl::responseCheckDBConsistencyOfAddressbook() Invalid adb database identified -> copied to /HBpersistence/core
+
+000035778 ms 2016-06-04 04:00:48,777 1 10000     0 C: pid 4129: CPAddressbookPresCtrl::responseCheckDBConsistencyOfAddressbook() Invalid adb database identified -> copied to /HBpersistence/core
+
+000010870 ms 1970-01-01 00:00:03,414 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000047286 ms 2016-07-21 17:43:33,285 1 10000     0 C: pid 4115: ExecutorGotErrCmp: PVCShutdown (reqState: NoShutdown, curState: ShutdownOk, errType: unmotivated state change)
+000047336 ms 2016-07-21 17:43:33,311 1 10000     0 C: pid 4115: ERROR: WRONG OnOffComponentState State!
+000047345 ms 2016-07-21 17:43:33,316 1 10000     0 C: pid 4115: 15) OnOffComponent:  <PVCShutdown>,
+000047352 ms 2016-07-21 17:43:33,326 1 10000     0 C: pid 4115:     Requested State: <NoShutdown>, CurrentState: <ShutdownOk>
+000047360 ms 2016-07-21 17:43:33,329 1 10000     0 C: pid 4115: COnOffExecutor::handleErrorComponents() - Set State 'STATE_EXECUTOR_ERROR'
+000050335 ms 2016-07-21 17:43:36,333 1 10000     0 C: pid 4115: CSPOnOffRequester.cpp:933: FATAL ERROR "OnOffExecutor is in failure state!" occured
+000050751 ms 2016-07-21 17:43:36,750 5    21     0 C: run fault pid 4115 tid 10 signal 6 code 0 ip 0x1033c78 ./early
+000053747 ms 2016-07-21 17:43:39,745 1 10000     0 C: pid 4113: unexpected termination of process "early". Application may be instable
+000010872 ms 1970-01-01 00:00:03,417 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000045394 ms 2016-07-31 12:03:12,394 1 10000     0 C: pid 4115: ExecutorGotErrCmp: PVCShutdown (reqState: NoShutdown, curState: ShutdownOk, errType: unmotivated state change)
+000045444 ms 2016-07-31 12:03:12,409 1 10000     0 C: pid 4115: ERROR: WRONG OnOffComponentState State!
+000045452 ms 2016-07-31 12:03:12,413 1 10000     0 C: pid 4115: 15) OnOffComponent:  <PVCShutdown>,
+000045461 ms 2016-07-31 12:03:12,419 1 10000     0 C: pid 4115:     Requested State: <NoShutdown>, CurrentState: <ShutdownOk>
+000045469 ms 2016-07-31 12:03:12,424 1 10000     0 C: pid 4115: COnOffExecutor::handleErrorComponents() - Set State 'STATE_EXECUTOR_ERROR'
+000048436 ms 2016-07-31 12:03:15,436 1 10000     0 C: pid 4115: CSPOnOffRequester.cpp:933: FATAL ERROR "OnOffExecutor is in failure state!" occured
+000052345 ms 2016-07-31 12:03:19,345 5    21     0 C: run fault pid 4115 tid 10 signal 6 code 0 ip 0x1033c78 ./early
+000061826 ms 2016-07-31 12:03:28,825 1 10000     0 C: pid 4113: unexpected termination of process "early". Application may be instable
+000010874 ms 1970-01-01 00:00:03,438 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000010911 ms 2017-02-14 17:53:21,910 5    21     0 C: run fault pid 4129 tid 3 signal 11 code 2 ip 0 usr/bin/vdev-flexgps
+000011338 ms 2017-02-14 17:53:22,338 1 10000     0 C: restart terminated /usr/bin/vdev-flexgps
+
+000043289 ms 2017-04-18 14:45:41,288 1 10000     0 C: pid 4115: ExecutorGotErrCmp: PVCShutdown (reqState: NoShutdown, curState: ShutdownOk, errType: unmotivated state change)
+000043339 ms 2017-04-18 14:45:41,302 1 10000     0 C: pid 4115: ERROR: WRONG OnOffComponentState State!
+000043348 ms 2017-04-18 14:45:41,305 1 10000     0 C: pid 4115: 15) OnOffComponent:  <PVCShutdown>,
+000043356 ms 2017-04-18 14:45:41,309 1 10000     0 C: pid 4115:     Requested State: <NoShutdown>, CurrentState: <ShutdownOk>
+000043364 ms 2017-04-18 14:45:41,314 1 10000     0 C: pid 4115: COnOffExecutor::handleErrorComponents() - Set State 'STATE_EXECUTOR_ERROR'
+000046321 ms 2017-04-18 14:45:44,320 1 10000     0 C: pid 4115: CSPOnOffRequester.cpp:933: FATAL ERROR "OnOffExecutor is in failure state!" occured
+000046713 ms 2017-04-18 14:45:44,713 5    21     0 C: run fault pid 4115 tid 10 signal 6 code 0 ip 0x1033c78 ./early
+000049618 ms 2017-04-18 14:45:47,618 1 10000     0 C: pid 4113: unexpected termination of process "early". Application may be instable
+000010864 ms 1970-01-01 00:00:03,362 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000011364 ms 1970-01-01 00:00:03,343 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000009351 ms 1970-01-01 00:00:03,351 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000043378 ms 2017-07-06 16:34:46,377 5    21     0 C: run fault pid 4126 tid 32 signal 11 code 1 ip 0x567bdc ./reloadnav
+000049279 ms 2017-07-06 16:34:52,279 1 10000     0 C: pid 4113: unexpected termination of process "reloadnav". Application may be instable
+000009360 ms 1970-01-01 00:00:03,380 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000050699 ms 2017-07-15 13:15:41,699 1 10000     0 C: pid 4115: ExecutorGotErrCmp: PVCShutdown (reqState: NoShutdown, curState: ShutdownOk, errType: unmotivated state change)
+000050749 ms 2017-07-15 13:15:41,712 1 10000     0 C: pid 4115: ERROR: WRONG OnOffComponentState State!
+000050757 ms 2017-07-15 13:15:41,714 1 10000     0 C: pid 4115: 15) OnOffComponent:  <PVCShutdown>,
+000050765 ms 2017-07-15 13:15:41,716 1 10000     0 C: pid 4115:     Requested State: <NoShutdown>, CurrentState: <ShutdownOk>
+000050773 ms 2017-07-15 13:15:41,720 1 10000     0 C: pid 4115: COnOffExecutor::handleErrorComponents() - Set State 'STATE_EXECUTOR_ERROR'
+000053726 ms 2017-07-15 13:15:44,725 1 10000     0 C: pid 4115: CSPOnOffRequester.cpp:933: FATAL ERROR "OnOffExecutor is in failure state!" occured
+000054196 ms 2017-07-15 13:15:45,195 5    21     0 C: run fault pid 4115 tid 10 signal 6 code 0 ip 0x1033c78 ./early
+000057185 ms 2017-07-15 13:15:48,184 1 10000     0 C: pid 4113: unexpected termination of process "early". Application may be instable
+000021973 ms 2017-08-05 14:01:03,973 5    21     0 C: run fault pid 4132 tid 3 signal 11 code 2 ip 0 usr/bin/vdev-flexgps
+000022488 ms 2017-08-05 14:01:04,487 1 10000     0 C: restart terminated /usr/bin/vdev-flexgps
+
+005418264 ms 2017-10-29 17:36:49,263 5    21     0 C: run fault pid 4118 tid 5 signal 11 code 1 ip 0x143400 sbin/devc-gpsatlasii
+005420170 ms 2017-10-29 17:36:51,169 1 10000     0 C: restart terminated /sbin/devc-gpsatlasii
+
+000011536 ms 2017-10-30 17:18:17,535 5    21     0 C: run fault pid 4129 tid 3 signal 11 code 2 ip 0 usr/bin/vdev-flexgps
+000011790 ms 2017-10-30 17:18:17,789 1 10000     0 C: restart terminated /usr/bin/vdev-flexgps
+
+000012673 ms 2018-07-09 22:58:23,635 1 10000     0 C: restart terminated /usr/sbin/dumper
+
+000012825 ms 2018-07-09 22:58:23,825 1 10000     0 C: restart terminated /usr/bin/vdev-flexgps
+
+000259793 ms 2018-07-15 10:43:25,792 1 10000     0 C: pid 4127: thread 45 (readerthread_reader1threadphone_rule) exceeded watchdog time
+000262878 ms 2018-07-15 10:43:28,878 1 10000     0 C: pid 4113: WD ERROR - Thread readerthread_reader1threadphone_rule Context 45 TID 37 in Process reload - CPU consumed in last 52904 ms by procnto-instr TID 1 idle   0f 29.109 % reloadnav TID 52 MapDrawTask_map2D  10r 19.757 % devc-gpsatlasii TID 5   11r 5.720 % reloadnav TID 37 NavCore_WAI_NavCoreLoader  10r 5.489 % reloadnav TID 16 MapviewerViewThread  10r 1.895 % 
+000263302 ms 2018-07-15 10:43:29,302 5    21     0 C: run fault pid 4127 tid 37 signal 6 code -1 ip 0x3c77b4 ./reload
+000010364 ms 1970-01-01 00:00:03,403 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000021864 ms 2018-09-07 19:55:40,864 5    21     0 C: run fault pid 4132 tid 3 signal 11 code 2 ip 0 usr/bin/vdev-flexgps
+000022267 ms 2018-09-07 19:55:41,267 1 10000     0 C: restart terminated /usr/bin/vdev-flexgps
+
+000021451 ms 2018-10-20 17:29:19,450 5    21     0 C: run fault pid 4132 tid 3 signal 11 code 2 ip 0 usr/bin/vdev-flexgps
+000021879 ms 2018-10-20 17:29:19,878 1 10000     0 C: restart terminated /usr/bin/vdev-flexgps
+
+000059193 ms 2019-04-14 11:48:50,193 1 10000     0 C: pid 4115: ExecutorGotErrCmp: PVCShutdown (reqState: NoShutdown, curState: ShutdownOk, errType: unmotivated state change)
+000059243 ms 2019-04-14 11:48:50,240 1 10000     0 C: pid 4115: ERROR: WRONG OnOffComponentState State!
+000059292 ms 2019-04-14 11:48:50,264 1 10000     0 C: pid 4115: 15) OnOffComponent:  <PVCShutdown>,
+000059301 ms 2019-04-14 11:48:50,272 1 10000     0 C: pid 4115:     Requested State: <NoShutdown>, CurrentState: <ShutdownOk>
+000059311 ms 2019-04-14 11:48:50,285 1 10000     0 C: pid 4115: COnOffExecutor::handleErrorComponents() - Set State 'STATE_EXECUTOR_ERROR'
+000062333 ms 2019-04-14 11:48:53,333 1 10000     0 C: pid 4115: CSPOnOffRequester.cpp:933: FATAL ERROR "OnOffExecutor is in failure state!" occured
+000062755 ms 2019-04-14 11:48:53,755 5    21     0 C: run fault pid 4115 tid 10 signal 6 code 0 ip 0x1033c78 ./early
+000065691 ms 2019-04-14 11:48:56,690 1 10000     0 C: pid 4113: unexpected termination of process "early". Application may be instable
+000009360 ms 1970-01-01 00:00:03,418 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000022181 ms 2019-04-22 10:31:47,181 5    21     0 C: run fault pid 4132 tid 3 signal 11 code 2 ip 0 usr/bin/vdev-flexgps
+000022649 ms 2019-04-22 10:31:47,649 1 10000     0 C: restart terminated /usr/bin/vdev-flexgps
+
+000629998 ms 2019-05-31 09:27:33,998 5    21     0 C: run fault pid 4127 tid 5 signal 11 code 1 ip 0x143400 sbin/devc-gpsatlasii
+000630991 ms 2019-05-31 09:27:34,991 1 10000     0 C: restart terminated /sbin/devc-gpsatlasii
+
+000288590 ms 2000-02-16 14:35:38,590 5    21     0 C: run fault pid 4116 tid 5 signal 11 code 1 ip 0x143400 sbin/devc-gpsatlasii
+000290115 ms 2000-02-16 14:35:40,115 1 10000     0 C: restart terminated /sbin/devc-gpsatlasii
+
+001278876 ms 2019-10-03 19:22:22,875 5    21     0 C: run fault pid 4127 tid 5 signal 11 code 1 ip 0x143400 sbin/devc-gpsatlasii
+001280110 ms 2019-10-03 19:22:24,108 1 10000     0 C: restart terminated /sbin/devc-gpsatlasii
+
+000022688 ms 2019-10-05 17:19:46,687 5    21     0 C: run fault pid 4132 tid 3 signal 11 code 2 ip 0 usr/bin/vdev-flexgps
+000023186 ms 2019-10-05 17:19:47,185 1 10000     0 C: restart terminated /usr/bin/vdev-flexgps
+
+000009875 ms 1970-01-01 00:00:03,470 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000009374 ms 1970-01-01 00:00:03,424 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000009369 ms 1970-01-01 00:00:03,457 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000009870 ms 1970-01-01 00:00:03,420 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000012865 ms 1970-01-01 00:00:03,786 1 10000     0 C: pid 4113: checkRecovery soft clean due to resets
+
+000012880 ms 1970-01-01 00:00:06,493 1 10000     0 C: pid 98323: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+001447237 ms 2020-08-27 17:26:44,236 1 10000     0 C: pid 4126: thread 97 (NavCore_DBM_NavCoreLoader) exceeded watchdog time
+001450323 ms 2020-08-27 17:26:47,323 1 10000     0 C: pid 4113: WD ERROR - Thread NavCore_DBM_NavCoreLoader Context 97 TID 23 in Process reloadnav - CPU consumed in last 39435 ms by procnto-instr TID 1 idle   0f 74.548 % reloadnav TID 22 NavCore_CDM_NavCoreLoader  10r 3.895 % procnto-instr TID 6   11r 2.767 % procnto-instr TID 4   30r 2.355 % devb-sd-atlasii TID 5   10r 1.895 % 
+001450814 ms 2020-08-27 17:26:47,814 5    21     0 C: run fault pid 4126 tid 23 signal 6 code -1 ip 0x1033dc4 ./reloadnav
+000009882 ms 1970-01-01 00:00:03,436 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000010399 ms 1970-01-01 00:00:03,552 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000010397 ms 1970-01-01 00:00:03,470 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000011390 ms 1970-01-01 00:00:03,467 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000009867 ms 1970-01-01 00:00:03,407 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000904053 ms 2021-03-25 18:31:51,987 5    21     0 C: run fault pid 4127 tid 39 signal 10 code 1 ip 0x366894 ./reloadnav
+000904455 ms 2021-03-25 18:31:53,452 1 10000     0 C: pid 4113: unexpected termination of process "reloadnav". Application may be instable
+000010875 ms 1970-01-01 00:00:03,381 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_IPC_WDT_RESET
+000009872 ms 1970-01-01 00:00:03,391 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000010364 ms 1970-01-01 00:00:03,442 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000009862 ms 1970-01-01 00:00:03,461 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000009362 ms 1970-01-01 00:00:03,453 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET

@@ -1,0 +1,33 @@
+***Logfile - Auto upload of CoreDump files, GauMemory file and Screenshot files on sd-card ***
+Logfile created on: 15.08.21 17:34:39 (UTC/GMT)
+Release Label: rneg_D_R33a_R33.04
+
+-----------------------------------------------------------------------------
+1.Copy coredump and gau memory files on SD ('/fs/sd0')...
+..GauMemory files on target flash file system: folder /HBpersistence/core
+..GauMemory files copied successfully on SD:
+-rw-rw-rw-  1     20646 Jan 01  2000 /fs/sd0/engdump/210815_173439/Flash/GauMemory
+..*.core files on target flash file system: folder /HBpersistence/core
+..*.core files copied successfully on SD:
+-rw-rw-rw-  1     16994 Mar 25 18:31 /fs/sd0/engdump/210815_173439/Flash/LogMemory.core
+-rw-rw-rw-  1     53248 Oct 27  2012 /fs/sd0/engdump/210815_173439/Flash/devb-sercd-shinwa-rneg.core
+-rw-rw-rw-  1     61440 Oct 03  2019 /fs/sd0/engdump/210815_173439/Flash/devc-gpsatlasii.core
+-rw-rw-rw-  1    110592 Apr 14  2019 /fs/sd0/engdump/210815_173439/Flash/early.core
+-rw-rw-rw-  1     19800 Dec 10  2012 /fs/sd0/engdump/210815_173439/Flash/pidin_WD.core
+-rw-rw-rw-  1     77824 Jul 15  2018 /fs/sd0/engdump/210815_173439/Flash/reload.core
+-rw-rw-rw-  1    106496 Mar 25 18:31 /fs/sd0/engdump/210815_173439/Flash/reloadnav.core
+-rw-rw-rw-  1      8192 Oct 05  2019 /fs/sd0/engdump/210815_173439/Flash/vdev-flexgps.core
+..*.png files on target flash file system: folder /HBpersistence/png
+..*.png files copied successfully on SD:
+-rw-rw-rw-  1     27262 Aug 15 17:35 /fs/sd0/engdump/210815_173439/Screenshot/screenshot.1.png
+
+-----------------------------------------------------------------------------
+2.Remove coredump and gau memory files on target ('/mnt/appdisk/system/log/core' and '/HBpersistence/core')...
+
+..*.core files on target flash file system removed successfully.
+..Folder contains no GauMemory files to delete on target flash file system.
+
+..*.png files on target flash file system removed successfully.
+
+-----------------------------------------------------------------------------
+***File upload finished***

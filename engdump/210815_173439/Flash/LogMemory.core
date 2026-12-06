@@ -1,0 +1,171 @@
+000009840 ms 1970-01-01 00:00:00,483 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009841 ms 1970-01-01 00:00:00,733 6 20000     0 C: Process[24]: 'RUN' '/bin/atlasII'
+000009841 ms 1970-01-01 00:00:00,734 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009842 ms 1970-01-01 00:00:00,765 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009842 ms 1970-01-01 00:00:00,810 6 20000     0 C: Interface [03]: 'AVAIL' '/dev/fs0p0'
+000009843 ms 1970-01-01 00:00:00,810 6 20000     0 C: Process[03]: 'RUN' '/sbin/devf-generic'
+000009844 ms 1970-01-01 00:00:00,815 6 20000     0 C: Interface [00]: 'AVAIL' '/dev/slog'
+000009844 ms 1970-01-01 00:00:00,816 6 20000     0 C: Process[00]: 'RUN' '/usr/sbin/slogger'
+000009845 ms 1970-01-01 00:00:00,817 6 20000     0 C: Interface [02]: 'AVAIL' '/dev/io-display'
+000009845 ms 1970-01-01 00:00:00,818 6 20000     0 C: Process[02]: 'RUN' '/sbin/io-display'
+000009846 ms 1970-01-01 00:00:00,819 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009846 ms 1970-01-01 00:00:00,839 6 20000     0 C: Interface [13]: 'AVAIL' '/dev/i2c0'
+000009847 ms 1970-01-01 00:00:00,840 6 20000     0 C: Process[15]: 'RUN' '/sbin/i2c-atlasii'
+000009847 ms 1970-01-01 00:00:00,915 6 20000     0 C: Process[24]: 'STOP' '/bin/atlasII'
+000009848 ms 1970-01-01 00:00:01,011 6 20000     0 C: Interface [20]: 'AVAIL' '/dev/snd'
+000009848 ms 1970-01-01 00:00:01,012 6 20000     0 C: Process[25]: 'RUN' '/sbin/io-audio'
+000009849 ms 1970-01-01 00:00:01,012 6 20000     0 C: Package [02]: 'RUN' 'AUDIO'
+000009850 ms 1970-01-01 00:00:01,234 6 20000     0 C: Interface [31]: 'AVAIL' '/dev/layermanager'
+000009850 ms 1970-01-01 00:00:01,235 6 20000     0 C: Process[04]: 'RUN' '/usr/bin/layermanager'
+000009851 ms 1970-01-01 00:00:01,236 6 20000     0 C: Package [00]: 'RUN' 'COMMON'
+000009851 ms 1970-01-01 00:00:01,240 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009852 ms 1970-01-01 00:00:01,270 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009852 ms 1970-01-01 00:00:01,396 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009853 ms 1970-01-01 00:00:01,468 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009853 ms 1970-01-01 00:00:01,517 6 20000     0 C: Interface [04]: 'AVAIL' '/dev/sysregs'
+000009854 ms 1970-01-01 00:00:01,518 6 20000     0 C: Process[05]: 'RUN' '/usr/bin/dev-sysregs'
+000009854 ms 1970-01-01 00:00:01,519 6 20000     0 C: Interface [14]: 'AVAIL' '/dev/ipc/ioc'
+000009855 ms 1970-01-01 00:00:01,520 6 20000     0 C: Process[16]: 'RUN' '/usr/bin/dev-ipc-uart'
+000009856 ms 1970-01-01 00:00:01,527 6 20000     0 C: Interface [29]: 'AVAIL' '/dev/adjmanager'
+000009856 ms 1970-01-01 00:00:01,527 6 20000     0 C: Process[39]: 'RUN' '/usr/bin/dev-adjmanager'
+000009857 ms 1970-01-01 00:00:01,528 6 20000     0 C: Package [01]: 'RUN' 'PREPARE_MV2_APP'
+000009858 ms 1970-01-01 00:00:01,532 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009858 ms 1970-01-01 00:00:01,569 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009859 ms 1970-01-01 00:00:01,622 6 20000     0 C: Process[28]: 'RUN' './root'
+000009859 ms 1970-01-01 00:00:01,622 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009860 ms 1970-01-01 00:00:01,661 6 20000     0 C: Interface [06]: 'AVAIL' '/proc/dumper'
+000009860 ms 1970-01-01 00:00:01,661 6 20000     0 C: Process[07]: 'RUN' '/usr/sbin/dumper'
+000009861 ms 1970-01-01 00:00:01,757 5 10000     0 C: pid 4113: application root started (watchdog is enabled)
+000009861 ms 1970-01-01 00:00:01,767 6 20000     0 C: Interface [15]: 'AVAIL' '/hbsystem'
+000009862 ms 1970-01-01 00:00:01,767 6 20000     0 C: Process[19]: 'RUN' '/usr/bin/multicored'
+000009862 ms 1970-01-01 00:00:01,768 6 20000     0 C: Package [03]: 'RUN' 'MV2_APP'
+000009863 ms 1970-01-01 00:00:01,944 5 10000     0 C: pid 4113: spawning child process early
+000009864 ms 1970-01-01 00:00:02,536 5 10000     0 C: pid 4115: process early started (watchdog is enabled)
+000009866 ms 1970-01-01 00:00:03,159 6 20000     0 C: Interface [22]: 'AVAIL' '/dev/cam0'
+000009867 ms 1970-01-01 00:00:03,407 1 10000     0 C: pid 4115: CSPOnOffRequester: Reset occured: WUR_SYSTEM_RESET
+000009877 ms 1970-01-01 00:00:03,854 5 10000     0 C: pid 4115: AMFMTuner (1) connected
+000009878 ms 1970-01-01 00:00:03,997 3 20003    50 C: pid 4115 t:0000003997ms: STRT_MP: AUDIO::Loaded
+000009878 ms 1970-01-01 00:00:03,999 3 20003    50 C: pid 4115 t:0000003999ms: STRT_MP: PVCIOC::Initialized
+000009879 ms 1970-01-01 00:00:04,012 3 20003    50 C: pid 4115 t:0000004011ms: STRT_MP: PSound::Loaded
+000009879 ms 1970-01-01 00:00:04,014 3 20003    50 C: pid 4115 t:0000004014ms: STRT_MP: VCMost::Initialized
+000009880 ms 1970-01-01 00:00:04,016 3 20003    50 C: pid 4115 t:0000004016ms: STRT_MP: PVCPersistency::ReadOnly
+000009880 ms 1970-01-01 00:00:04,018 3 20003    50 C: pid 4115 t:0000004018ms: STRT_MP: PSound::AudioReady
+000009881 ms 1970-01-01 00:00:04,020 3 20003    50 C: pid 4115 t:0000004020ms: STRT_MP: PParkDistanceControl::Loaded
+000009922 ms 1970-01-01 00:00:04,032 3 20003    50 C: pid 4115 t:0000004031ms: STRT_MP: INTERMEDIATE OPERATING STATE REACHED
+::AudioInit
+000009923 ms 1970-01-01 00:00:04,225 5 10000     0 C: pid 4115: AMFMTuner ready
+000009924 ms 2000-01-01 00:00:00,547 5 10000     0 C: pid 4113: spawning child process reloadnav
+000009925 ms 2000-01-01 00:00:00,552 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009925 ms 2000-01-01 00:00:00,730 6 20000     0 C: Interface [21]: 'AVAIL' '/dev/cd0'
+000009926 ms 2000-01-01 00:00:00,731 6 20000     0 C: Process[26]: 'RUN' '/sbin/devb-sercd-shinwa-rneg'
+000009926 ms 2000-01-01 00:00:00,731 6 20000     0 C: Package [20]: 'RUN' 'SCD SHINWA'
+000009927 ms 2000-01-01 00:00:00,733 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009928 ms 2000-01-01 00:00:00,794 3 20003    50 C: pid 4115 t:0000004793ms: STRT_MP: PVCAdjustManager::AdjustDataChecked
+000009928 ms 2000-01-01 00:00:00,973 5 10000     0 C: pid 4115: Audio ready
+000009929 ms 2000-01-01 00:00:01,014 3 20003    50 C: pid 4115 t:0000005014ms: STRT_MP: PHMIOnOffComponent::Booted
+000009929 ms 2000-01-01 00:00:01,040 6 20000     0 C: Process[30]: 'RUN' '/bin/io-fs'
+000009930 ms 2000-01-01 00:00:01,041 6 20000     0 C: Package [21]: 'RUN' 'IO-FS SHINWA'
+000009930 ms 2000-01-01 00:00:01,709 3 20003    50 C: pid 4115 t:0000005709ms: STRT_MP: PHMIOnOffComponent::LastModeLoaded
+000009931 ms 2000-01-01 00:00:01,770 3 20003    50 C: pid 4115 t:0000005769ms: STRT_MP: PVCIOC::HMIInteraction
+000009932 ms 2000-01-01 00:00:01,791 3 20003    50 C: pid 4115 t:0000005790ms: STRT_MP: OPERATING STATE REACHED::FirstTuner
+000009932 ms 2000-01-01 00:00:01,918 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009933 ms 2000-01-01 00:14:21,074 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009934 ms 2000-01-01 00:14:21,221 3 20003    50 C: pid 4115 t:0000006221ms: STRT_MP: PREPARE_MV2_APP::Loaded
+000009934 ms 2000-01-01 00:14:21,235 3 20003    50 C: pid 4115 t:0000006234ms: STRT_MP: COMMON::Loaded
+000009935 ms 2000-01-01 00:14:21,244 3 20003    50 C: pid 4115 t:0000006244ms: STRT_MP: VCPosterior::RNEGTracingLoaded
+000009935 ms 2000-01-01 00:14:21,249 3 20003    50 C: pid 4115 t:0000006249ms: STRT_MP: VCAntitheft::Loaded
+000009936 ms 2000-01-01 00:14:21,251 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009937 ms 2000-01-01 00:14:21,276 6 20000     0 C: Process[44]: 'RUN' '/usr/bin/cidguard'
+000009937 ms 2000-01-01 00:14:21,280 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009938 ms 2000-01-01 00:14:21,320 3 20003    50 C: pid 4115 t:0000006320ms: STRT_MP: GMediaDetector::Loaded
+000009938 ms 2000-01-01 00:14:21,328 3 20003    50 C: pid 4115 t:0000006328ms: STRT_MP: PInstrumentcluster::Loaded
+000009939 ms 2000-01-01 00:14:21,335 3 20003    50 C: pid 4115 t:0000006334ms: STRT_MP: VCDeviceInfoServerIO::Loaded
+000009940 ms 2000-01-01 00:14:21,399 3 20003    50 C: pid 4115 t:0000006398ms: STRT_MP: PHMIOnOffComponent::FullyOperable
+000009940 ms 2000-01-01 00:14:21,688 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009941 ms 2000-01-01 00:14:21,708 6 20000     0 C: Process[27]: 'RUN' '/sbin/rneg-sd-ctl'
+000009941 ms 2000-01-01 00:14:21,711 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009942 ms 2000-01-01 00:14:21,843 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009943 ms 2000-01-01 00:14:21,966 4 10000     0 C: 4119 opened multicored debug level /hbsystem/multicore/navi/dbglvl fd 4
+000009943 ms 2000-01-01 00:14:22,049 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009944 ms 2000-01-01 00:14:22,164 5 10000     0 C: pid 4124: application srv_drivehandler started (watchdog is enabled)
+000009944 ms 2000-01-01 00:14:22,332 6 20000     0 C: Package [17]: 'RUN' 'RELOAD_IFS_3'
+000009945 ms 2000-01-01 00:14:22,334 6 20000     0 C: Package [16]: 'RUN' 'RELOAD_IFS_2'
+000009945 ms 2000-01-01 00:14:22,338 6 20000     0 C: Interface [17]: 'AVAIL' '/dev/gps'
+000009946 ms 2000-01-01 00:14:22,338 6 20000     0 C: Process[21]: 'RUN' '/sbin/devc-gpsatlasii'
+000009946 ms 2000-01-01 00:14:22,349 6 20000     0 C: Interface [19]: 'AVAIL' '/dev/ndr'
+000009947 ms 2000-01-01 00:14:22,349 6 20000     0 C: Process[23]: 'RUN' '/usr/bin/ndr'
+000009947 ms 2000-01-01 00:14:22,350 6 20000     0 C: Package [04]: 'RUN' 'NAVI'
+000009948 ms 2000-01-01 00:14:22,353 6 20000     0 C: Interface [08]: 'AVAIL' '/dev/pipe'
+000009949 ms 2000-01-01 00:14:22,354 6 20000     0 C: Process[10]: 'RUN' '/sbin/pipe'
+000009949 ms 2000-01-01 00:14:22,354 6 20000     0 C: Package [05]: 'RUN' 'RANCID_INTERFACES'
+000009950 ms 2000-01-01 00:14:22,516 6 20000     0 C: Interface [23]: 'AVAIL' '/srv/hbdrv0'
+000009950 ms 2000-01-01 00:14:22,517 6 20000     0 C: Process[29]: 'RUN' '/usr/bin/srv_drivehandler'
+000009951 ms 2000-01-01 00:14:22,517 6 20000     0 C: Package [10]: 'RUN' 'MEDIA_DETECTION'
+000009951 ms 2000-01-01 00:14:22,614 3 20003    50 C: pid 4115 t:0000007614ms: STRT_MP: NAVI::Loaded
+000009952 ms 2000-01-01 00:14:22,678 6 20000     0 C: Interface [24]: 'AVAIL' '/fs/tmpfs'
+000009953 ms 2000-01-01 00:14:22,679 6 20000     0 C: Process[31]: 'RUN' '/bin/io-fs'
+000009953 ms 2000-01-01 00:14:22,679 6 20000     0 C: Package [09]: 'RUN' 'MEDIA'
+000009994 ms 2000-01-01 00:14:22,680 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000009995 ms 2000-01-01 00:14:22,698 3 20003    50 C: pid 4115 t:0000007698ms: STRT_MP: RANCID_INTERFACES::Loaded
+000009995 ms 2000-01-01 00:14:22,703 3 20003    50 C: pid 4115 t:0000007703ms: STRT_MP: RELOAD_IFS_2::Loaded
+000009996 ms 2000-01-01 00:14:22,709 3 20003    50 C: pid 4115 t:0000007708ms: STRT_MP: RELOAD_IFS_3::Loaded
+000009996 ms 2000-01-01 00:14:22,716 3 20003    50 C: pid 4115 t:0000007715ms: STRT_MP: PVCNavCore::Started
+000009997 ms 2000-01-01 00:14:22,722 3 20003    50 C: pid 4115 t:0000007722ms: STRT_MP: PVCSisPersistency::FullyOperable
+000009997 ms 2000-01-01 00:14:22,728 3 20003    50 C: pid 4115 t:0000007728ms: STRT_MP: PVCPersistency::RemountPersistency
+000009998 ms 2000-01-01 00:14:22,735 3 20003    50 C: pid 4115 t:0000007735ms: STRT_MP: VCDeviceInfoServerIO::Notified
+000009998 ms 2000-01-01 00:14:22,744 3 20003    50 C: pid 4115 t:0000007744ms: STRT_MP: PVCTracing::Stage1
+000009999 ms 2000-01-01 00:14:22,750 3 20003    50 C: pid 4115 t:0000007750ms: STRT_MP: PVCAdjustManager::AdjustDataWritten
+000010000 ms 2000-01-01 00:14:22,893 3 20003    50 C: pid 4115 t:0000007893ms: STRT_MP: MEDIA::Loaded
+000010000 ms 2000-01-01 00:14:22,900 3 20003    50 C: pid 4115 t:0000007899ms: STRT_MP: MEDIA_DETECTION::Loaded
+000010001 ms 2000-01-01 00:14:22,905 3 20003    50 C: pid 4115 t:0000007905ms: STRT_MP: PSwdl::Loaded
+000010001 ms 2000-01-01 00:14:23,659 3 20003    50 C: pid 4115 t:0000008659ms: STRT_MP: VCGPS::Loaded
+000010758 ms 2000-01-01 00:14:25,758 5 10000     0 C: pid 4127: process reloadnav started (watchdog is enabled)
+000011148 ms 2000-01-01 00:14:26,147 5 10000     0 C: pid 4113: spawning child process reload
+000011456 ms 2000-01-01 00:14:26,456 6 20000     0 C: Interface [25]: 'AVAIL' '/dev/io-media'
+000011497 ms 2000-01-01 00:14:26,457 6 20000     0 C: Process[32]: 'RUN' '/bin/io-media-generic'
+000011498 ms 2000-01-01 00:14:26,468 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000011588 ms 2000-01-01 00:14:26,588 6 20000     0 C: Process[41]: 'RUN' '/usr/bin/gpsmc'
+000011629 ms 2000-01-01 00:14:26,589 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000011728 ms 2000-01-01 00:14:26,728 6 20000     0 C: Interface [01]: 'AVAIL' '/mnt/HBproject1'
+000012009 ms 2000-01-01 00:14:27,009 6 20000     0 C: Interface [18]: 'AVAIL' '/dev/flexgps_update'
+000012050 ms 2000-01-01 00:14:27,010 6 20000     0 C: Process[22]: 'RUN' '/usr/bin/vdev-flexgps'
+000012051 ms 2000-01-01 00:14:27,011 6 20000     0 C: Package [19]: 'RUN' 'FLEXGPS'
+000012263 ms 2000-01-01 00:14:27,263 5 10000     0 C: pid 4128: process reload started (watchdog is enabled)
+000013568 ms 2000-01-01 00:14:28,568 4 10000     0 C: setMulticoredActive=1
+000013609 ms 2000-01-01 00:14:28,573 4 10000     0 C: 4119 change debug level to 2
+000013610 ms 2000-01-01 00:14:28,573 4 10000     0 C: change NaviBox debug level to 2
+000013719 ms 2000-01-01 00:14:28,718 2 10000     0 C: pid 4128: SWDL DataHandler: Error opening file /HBpersistence/upd_status , message: No error
+000013799 ms 2000-01-01 00:14:28,792 2 10000     0 C: pid 4128: SWDL file access error: -1=open(/HBpersistence/upd_status,0h,0h), error=2 (No such file or directory), attempt=1
+000013840 ms 2000-01-01 00:14:28,803 2 10000     0 C: pid 4128: SWDL DataHandler: Error opening file /HBpersistence/upd_status for reading, message: No such file or directory
+000014932 ms 2000-01-01 00:14:29,931 6 20000     0 C: Interface [26]: 'AVAIL' '/dev/qdb/mme'
+000014973 ms 2000-01-01 00:14:29,933 6 20000     0 C: Process[33]: 'RUN' '/bin/qdb'
+000014974 ms 2000-01-01 00:14:29,934 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000015066 ms 2000-01-01 00:14:30,066 4 10000     0 C: change NaviBox debug level to 2
+000018104 ms 2000-01-01 00:14:33,104 6 20000     0 C: Interface [27]: 'AVAIL' '/dev/mme'
+000018145 ms 2000-01-01 00:14:33,105 6 20000     0 C: Process[34]: 'RUN' '/bin/mme-becker'
+000018146 ms 2000-01-01 00:14:33,106 6 20000     0 C: Package [12]: 'RUN' 'MME'
+000018186 ms 2000-01-01 00:14:33,160 3 20003    50 C: pid 4115 t:0000018160ms: STRT_MP: MME::Loaded
+000024099 ms 2000-01-01 00:14:39,099 3 20003    50 C: pid 4115 t:0000024098ms: STRT_MP: PVCMmePresCtrl::Ready
+000035851 ms 2000-01-01 00:14:50,850 3 20003    50 C: pid 4115 t:0000035850ms: STRT_MP: VCMap::Loaded
+000035891 ms 2000-01-01 00:14:50,860 3 20003    50 C: pid 4115 t:0000035860ms: STRT_MP: INTERMEDIATE OPERATING STATE REACHED
+::PreNormal
+000035892 ms 2000-01-01 00:14:50,889 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000035932 ms 2000-01-01 00:14:50,897 3 20003    50 C: pid 4115 t:0000035897ms: STRT_MP: VCPhone::Loaded
+000035933 ms 2000-01-01 00:14:50,904 3 20003    50 C: pid 4115 t:0000035903ms: STRT_MP: PVCTracing::Stage2
+000035933 ms 2000-01-01 00:14:50,909 3 20003    50 C: pid 4115 t:0000035909ms: STRT_MP: VCPosterior::VersionManagerLoaded
+000036148 ms 2000-01-01 00:14:51,147 6 20000     0 C: Process[08]: 'RUN' '/usr/bin/enableUart0'
+000036189 ms 2000-01-01 00:14:51,150 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000036383 ms 2000-01-01 00:14:51,383 6 20000     0 C: Process[08]: 'STOP' '/usr/bin/enableUart0'
+000036482 ms 2000-01-01 00:14:51,481 6 20000     0 C: Interface [07]: 'AVAIL' '/dev/ser3'
+000036522 ms 2000-01-01 00:14:51,483 6 20000     0 C: Process[09]: 'RUN' '/sbin/devc-seratlasii'
+000036523 ms 2000-01-01 00:14:51,484 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000036765 ms 2000-01-01 00:14:51,764 3 20003    50 C: pid 4115 t:0000036764ms: STRT_MP: PVCAdjustManager::AdjustDataVerified
+000036806 ms 2000-01-01 00:14:51,784 3 20003    50 C: pid 4115 t:0000036783ms: STRT_MP: OPERATING STATE REACHED::Normal
+000040246 ms 2000-01-01 00:14:55,246 6 20000     0 C: Interface [30]: 'AVAIL' '/dev/scp_pss'
+000040287 ms 2000-01-01 00:14:55,248 6 20000     0 C: Process[35]: 'RUN' '/mnt/HBproject1/PSSBSSProcess_dpc'
+000040288 ms 2000-01-01 00:14:55,249 6 20000     0 C: Partition Id: Name: System, Id: 0, Index: 0
+000040739 ms 2000-01-01 00:14:55,738 6 20000     0 C: Process[42]: 'RUN' '/bin/ksh'
+000040780 ms 2000-01-01 00:14:55,740 6 20000     0 C: Package [07]: 'RUN' 'PHONE'
+000069417 ms 2000-01-01 00:15:24,417 6 20000     0 C: Process[42]: 'STOP' '/bin/ksh'
+000904053 ms 2021-03-25 18:31:51,987 5    21     0 C: run fault pid 4127 tid 39 signal 10 code 1 ip 0x366894 ./reloadnav
+000904455 ms 2021-03-25 18:31:53,452 1 10000     0 C: pid 4113: unexpected termination of process "reloadnav". Application may be instable
